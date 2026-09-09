@@ -1,6 +1,6 @@
 {
   "name": "@sorokchat-messenger/cryptography-abstractions",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Abstractions for client and server cryptography api",
   "keywords": [
     "abstactions",
@@ -35,7 +35,9 @@
       "types": "./dist/index.d.ts"
     }
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "devDependencies": {
     "@sorokchat-messenger/core": "^1.0.0",
     "prettier": "^3.9.6"
