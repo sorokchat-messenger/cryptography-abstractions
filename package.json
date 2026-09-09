@@ -1,0 +1,43 @@
+{
+  "name": "@sorokchat-messenger/cryptography-abstractions",
+  "version": "1.0.0",
+  "description": "Abstractions for client and server cryptography api",
+  "keywords": [
+    "abstactions",
+    "security",
+    "cryptography",
+    "api",
+    "client",
+    "server"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "homepage": "https://github.com/sorokchat-messenger/cryptography-abstractions#readme",
+  "bugs": {
+    "url": "https://github.com/sorokchat-messenger/cryptography-abstractions/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/sorokchat-messenger/cryptography-abstractions.git"
+  },
+  "license": "MIT",
+  "author": "Sorokovsky Andrey <Sorokovsky0809@gmail.com>",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist"],
+  "devDependencies": {
+    "@sorokchat-messenger/core": "^1.0.0",
+    "prettier": "^3.9.6"
+  }
+}
