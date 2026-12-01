@@ -41,5 +41,9 @@
   "devDependencies": {
     "@sorokchat-messenger/core": "^1.0.0",
     "prettier": "^3.9.6"
+  },
+  "dependencies": {
+    "@typescript/typescript-linux-x64": "^7.0.2",
+    "typescript": "^7.0.2"
   }
 }
