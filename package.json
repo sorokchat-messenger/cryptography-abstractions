@@ -1,6 +1,6 @@
 {
   "name": "@sorokchat-messenger/cryptography-abstractions",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Abstractions for client and server cryptography api",
   "keywords": [
     "abstactions",
